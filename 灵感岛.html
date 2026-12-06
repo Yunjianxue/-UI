@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>灵感岛新版 · 从生活经历找到项目</title>
+<style>
+:root{color-scheme:light;--paper:#f8f6ef;--ink:#203c32;--muted:#58695e;--line:#d9ded1;--green:#235641;--pale:#e8f0e1;--orange:#ac582d}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 85% 5%,#e8eddb66,transparent 42%),var(--paper);font:16px/1.7 "Microsoft YaHei","PingFang SC",sans-serif;overflow-wrap:anywhere}header{max-width:1130px;margin:auto;padding:18px 28px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.brand{font-weight:800;letter-spacing:.04em;display:flex;gap:10px;align-items:center;font-size:21px}.mark{position:relative;width:33px;height:33px;border-radius:50%;background:var(--green);display:inline-block}.mark:before,.mark:after{content:"";position:absolute;bottom:9px;width:12px;height:17px;background:#dcecc3;border-radius:100% 0 85% 0;left:16px;transform:rotate(8deg)}.mark:after{left:7px;bottom:10px;width:10px;height:12px;transform:scaleX(-1)}.mode{font-size:13px;color:var(--muted)}.mode:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#94a66e;margin-right:8px}main{max-width:900px;margin:0 auto;padding:46px 28px 64px}.intro{margin:0 0 24px}h1,h2,h3,p{margin:0}h1{font-family:"Songti SC","SimSun",serif;font-size:clamp(30px,4.1vw,52px);line-height:1.24;letter-spacing:-.045em;margin:10px 0 12px}h1 em{font-style:normal;color:var(--green)}h2{line-height:1.45;font-size:22px}h3{font-size:18px}.lead,.muted,small{color:var(--muted)}small,.meta,.eyeline{font-size:13px}.eyeline{color:var(--green);font-weight:700}.sheet{padding:26px 30px;background:#fffef9;border:1px solid #ced8c7;border-radius:17px;box-shadow:0 7px 0 -3px #e7eadd,0 16px 32px -21px #77836b}.sheet label,.fieldlabel{font-size:17px;font-weight:700}textarea,input,select,button{font:inherit;color:inherit}textarea,input,select{width:100%;border:1px solid var(--line);border-radius:8px;background:#fffefa;padding:11px;line-height:1.6}textarea{resize:vertical;display:block;min-height:86px}.writing{border:0;border-radius:0;min-height:122px;padding:5px 0;background:repeating-linear-gradient(transparent 0,transparent 31px,#e5e7db 32px);line-height:32px;margin:12px 0 8px}.writing::placeholder{color:#778376}button{background:#fffefa;border:1px solid #c8d1c3;border-radius:8px;padding:8px 13px;cursor:pointer;font-weight:600;font-size:14px}button:hover{background:var(--pale)}button.primary{background:var(--green);border-color:var(--green);color:white;padding:11px 20px}button.primary:hover{background:#193f30}button.link{border:0;background:transparent;color:var(--green);font-weight:500;padding:6px}.actions,.row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.row{justify-content:space-between}.actions{margin-top:14px}.meta{margin-top:14px;color:var(--muted)}.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:22px;color:var(--muted);font-size:13px}.paper-section{padding:21px 0;border-bottom:1px solid var(--line)}.paper-section:first-child{padding-top:0}.paper-section h2,.paper-section h3,label+textarea,label+input{margin-bottom:7px}.excerpt{white-space:pre-wrap;border-left:3px solid #abbf99;padding-left:16px}.note{padding:14px 17px;border-radius:9px;background:var(--pale)}.warn{background:#f7eada}.card{background:#fffef9;padding:21px;border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;gap:9px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card .primary{margin-top:auto}.card p,.detail{font-size:15px}.minor{font-size:13px;color:var(--muted)}.tag{font-size:12px;font-weight:700;color:var(--orange)}button[aria-pressed=true]{background:var(--pale);border-color:#7b9a75}.source{padding:14px 0}.source+.source{border-top:1px dashed var(--line)}.block{margin:18px 0}.block strong{display:block}pre{font:inherit;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}.back{margin-bottom:12px}summary{cursor:pointer;font-weight:650}details{margin-top:16px}ul{padding-left:22px}.status{color:#894320;font-size:14px}.status:not(:empty){margin-top:10px}button:focus-visible,textarea:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #948247;outline-offset:3px}dialog{width:min(580px,94vw);border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#213e3555}dialog textarea{height:180px}
+@media(max-width:720px){main{padding:25px 18px 40px}header{padding:12px 18px}.cards{grid-template-columns:1fr}.sheet{padding:18px}.intro{margin-bottom:16px}.writing{min-height:104px}.foot{display:grid}.row>.primary{margin-left:auto}}
+@media(max-height:650px){main{padding-top:15px}.intro{margin-bottom:12px}.intro h1{margin:3px 0}.writing{min-height:76px;height:76px}}
+/* The cover and input form share one notebook edge. */
+:root {
+  --paper:#f4f5ea; --ink:#203f35; --muted:#53665a;
+  --green:#205d46; --pale:#e3eddc; --line:#ccd5c6;
+}
+body {background:var(--paper)}
+header {max-width:1152px;padding:17px 30px}
+.brand {font-size:23px}
+.mark {border-radius:11px}
+.mode {padding:3px 11px;border:1px solid #c6d3bf;border-radius:20px}
+main {max-width:940px;padding-top:32px}
+main[data-page="home"], main[data-page="ideas"] {max-width:1112px}
+.cover {
+  position:relative;isolation:isolate;overflow:hidden;padding:40px 44px;
+  border-radius:18px 18px 0 0;background:#e0eacb;
+  border:1px solid #becdb3;border-bottom:none;
+}
+.cover-copy {position:relative;z-index:1;max-width:60%}
+.cover h1 {font-size:clamp(36px,3.9vw,55px);line-height:1.29;font-weight:700;margin:0 0 14px}
+.cover-copy p {max-width:37em;font-size:15px}
+.cover canvas {position:absolute;right:-2%;top:0;height:100%;width:46%;object-fit:contain}
+.sheet {box-shadow:0 5px 14px -12px #465e45}
+.notebook {border-radius:0 0 18px 18px;padding:26px 42px 24px}
+.notebook label {font-size:20px;letter-spacing:-.025em}
+.writing {line-height:34px;min-height:108px;margin:8px 0 18px;padding:0 4px;background:repeating-linear-gradient(transparent 0,transparent 33px,#dce1d4 33px,#dce1d4 34px)}
+.writing::placeholder {color:#657467}
+.notebook-tools,.sample-tools {display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.notebook-tools {justify-content:space-between;gap:14px}
+.sample-tools .link {text-decoration:underline;text-decoration-color:#a4b29c;text-underline-offset:5px}
+button {min-height:42px;touch-action:manipulation}
+button.primary {padding:11px 20px}
+.notebook .primary {border-radius:24px}
+.intro {max-width:760px}
+.intro h1 {font-size:clamp(30px,3.8vw,46px)}
+.foot {margin:16px 2px}
+.cards {gap:15px}
+.card {border-radius:12px;border-top:5px solid #7b986d;padding:22px;gap:12px}
+.card:nth-child(2) {border-top-color:#b77c54}
+.card:nth-child(3) {border-top-color:#698e95}
+.card h2 {font-family:"Songti SC","SimSun",serif;font-size:25px}
+.card p:first-of-type {font-size:16px}
+.card .minor {font-size:14px}
+.card p:has(strong) {padding-block:12px;border-block:1px solid var(--line)}
+.source {padding:18px 0}
+.source button[aria-pressed=true]::before {content:"✓ ";font-weight:700}
+.field-group {margin:0;border-bottom:1px solid var(--line)}
+.field-group summary {padding:17px 2px}
+.field-group dl {margin:0 0 15px}
+.field-group dl>div {display:grid;grid-template-columns:9em 1fr;gap:16px;padding:8px 0}
+.field-group dt {font-size:14px;color:var(--muted)}
+.field-group dd {margin:0;white-space:pre-wrap;min-width:0}
+[data-page="detail"] .sheet>.primary {margin:12px 0 18px}
+@media(max-width:760px){
+  header{padding:12px 18px}
+  main{padding:22px 16px 40px}
+  .cover{padding:23px 20px}
+  .cover-copy{max-width:none}
+  .cover canvas{opacity:.23;right:-14%;width:50%;z-index:-1}
+  .cover h1{font-size:clamp(27px,6.6vw,39px);margin-bottom:10px}
+  .cover-copy p{max-width:26em}
+  .notebook{padding:19px 18px}
+  .notebook label{font-size:17px}
+  .notebook-tools>.primary{width:100%}
+  .notebook-tools{gap:8px}
+  .sample-tools{gap:0}
+  .sample-tools button,button.primary{min-height:44px}
+  .cards{grid-template-columns:1fr}
+  .field-group dl>div{grid-template-columns:1fr;gap:2px}
+}
+@media(max-height:650px){.cover{padding-block:14px}.notebook{padding-block:14px}.writing{min-height:74px;height:74px}}
+.header-tools {display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+#model-settings {padding:24px}
+#model-settings label {display:block;margin-top:12px;font-weight:650}
+#model-settings input {margin-bottom:0}
+#model-settings .muted {margin-top:5px}
+</style></head><body>
+<header><div class="brand"><span aria-hidden="true" class="mark"></span>灵感岛</div><div class="header-tools"><span class="mode">离线演示</span><button id="open-settings" hidden type="button">连接设置</button></div></header>
+<main id="app"></main>
+<dialog id="model-settings" aria-labelledby="settings-title">
+ <h2 id="settings-title">连接设置</h2>
+ <p class="muted">分别测试并启用。网页里填写的凭证在关闭后端后清空。</p>
+ <details open>
+ <summary>AI 模型 <span id="model-config-state" class="minor"></span></summary>
+ <form id="model-form" method="dialog" autocomplete="off">
+  <label for="model-base">API 地址</label>
+  <input id="model-base" type="url" placeholder="https://你的模型平台/v1" maxlength="500" required>
+  <label for="model-key">API 密钥</label>
+  <input id="model-key" type="password" maxlength="1000" autocomplete="new-password" spellcheck="false" required>
+  <label for="model-name">模型名</label>
+  <input id="model-name" type="text" maxlength="180" placeholder="平台提供的模型 ID" spellcheck="false" required>
+  <div class="actions"><button class="primary" type="submit">测试并启用模型</button></div>
+  <p class="status" id="settings-status" role="status"></p>
+ </form>
+ </details>
+ <details>
+ <summary>知乎搜索 <span id="zhihu-config-state" class="minor"></span></summary>
+ <form id="zhihu-form" method="dialog" autocomplete="off">
+  <label for="zhihu-secret">Access Secret</label>
+  <input id="zhihu-secret" type="password" maxlength="1000" autocomplete="new-password" spellcheck="false" required>
+  <p class="minor">从 <a href="https://developer.zhihu.com/profile" target="_blank" rel="noopener noreferrer">知乎开放平台个人中心</a> 获取。测试会发起一次站内搜索。</p>
+  <div class="actions"><button class="primary" type="submit">测试并启用知乎搜索</button></div>
+  <p class="status" id="zhihu-settings-status" role="status"></p>
+ </form>
+ </details>
+ <div class="actions"><button id="close-settings" type="button">完成</button></div>
+</dialog>
+<dialog id="fallback" aria-labelledby="copyMessage"><p id="copyMessage">自动复制失败，你可以选中下方文字手动复制。</p><textarea id="copyText" readonly aria-labelledby="copyMessage"></textarea><form method="dialog"><button>关闭</button></form></dialog>
+<script>
+
+// 离线素材。每条想法有自己的使用步骤、交付结果和试用方式。
+const examples=[
+ '每次参加黑客松，我都不知道要做什么。不是不会写代码，而是想不出什么问题值得解决，经常拖到快截止才随便选一个题目。',
+ '我报名校园活动时，要在群公告和几篇推文里找材料要求，上次提交前才发现少了一份附件。',
+ '昨天出门忘记带伞，只好向同学借了一把。这是我第一次遇到这种事。'
+];
+const clues=[
+ {id:'collect',terms:['黑客松','选题','灵感','点子'],title:'平时遇到的麻烦，到了比赛当天想不起来了',body:'一位参赛者试着随手记下卡住的一步，到组队时拿出来讨论。',use:'保留一条原始经历，方便选题时回看。'},
+ {id:'scope',terms:['黑客松','选题','范围','赛题'],title:'有好几个想法，怎样挑一个能演示的？',body:'两位队友先说清观众最后能看到什么，再删掉演示用不到的功能。',use:'试做前写下观众最后能看到什么。'},
+ {id:'signup',terms:['报名','材料','附件','校园活动'],title:'报名说明散在不同通知里',body:'准备材料时还得回群里确认哪份通知更新。',use:'在每项材料旁保留原通知的位置。'}
+];
+const catalog=[
+ ['bank','问题存折','把平时遇到的小麻烦存下来，赛前翻出一条想做的。','临近比赛才开始回忆问题','想随手记问题的学生','记下一件困扰|给记录加标签|筛出想试做的一条','记录今天的麻烦，选标签，到比赛前筛出感兴趣的记录。','低','用表单和筛选就能完成。','请同学记下今天的一件事，再试着从三条记录里找回它。'],
+ ['sieve','48 小时选题筛选器','把手里的点子放在一起，按比赛时间和自己会的技能做取舍。','有想法时难以做决定','已经有几个点子的参赛者','输入两个想法|勾选可用时间与技能|列出各自需要删减的一步','输入两个点子，选出时间和技能限制，比较取舍后保留一个。','中','需要把每种取舍的理由讲清楚。','让队友带两个真实想法来，看他能否讲清留下其中一个的理由。'],
+ ['split','赛题拆解器','从宽泛赛题中找出一个可以去问真人的问题。','读完赛题却不知道从哪里调查','刚拿到赛题的团队','写下赛题|选择人群和场景|组合一张访谈问题卡','输入赛题，选一个能接触的人群和场景，带走一句访谈问题。','中','要为不同场景准备合适的问题。','请同学拿生成的问题去问一个人，看回答里有没有具体经历。'],
+ ['ballot','队友盲选板','先各自选想做的题，再翻开理由讨论分歧。','小组讨论时很快被第一个提议带走','正在组队选题的人','录入点子|轮流匿名选择|翻开选择理由','在一台设备上写下两个题目，队友轮流选择，再一起翻开理由。','低','一台设备就能轮流体验。','找两位队友试选，观察揭晓后能否说出意见不同的原因。'],
+ ['rehearse','一分钟演示排练台','用三张画面预演一个点子做出来会是什么样。','还没开发就把功能越加越多','准备黑客松演示的人','写下起点|填写观众的一个操作|播放结果画面','填好起点、操作和结果，点播放，让队友当一次观众。','低','只需按顺序切换三张画面。','请队友看完排练，用一句话说出产品能做什么。'],
+ ['diary','选题回看日历','把几天的困扰按日期放在一起，找出重复出现的一件事。','回忆时很难判断同一问题出现过几次','愿意持续记录生活的人','按日期记事|手动归为同类|查看重复日期','记下两天的经历，把同类记录放一起，查看出现过的日期。','中','需要把日期与多条记录对应起来。','用三条真实笔记试排一次，检查能否找回每次发生的细节。'],
+ ['list','一页行动清单','把一次容易漏掉的任务拆成能逐项勾掉的清单。','容易漏掉一个步骤','要再次完成同一任务的人','写下任务|添加三个步骤|勾选并查看剩余事项','写一件要做的事，列出步骤，边做边勾，最后看到完成情况。','低','只需要记录每项是否完成。','请同学照清单做一次，看看还漏了哪一步。'],
+ ['route','分岔指路卡','回答一个关于当前情况的问题，找到适合自己的下一步。','面对多个入口时不知道选哪个','第一次办理这件事的人','填写两种情况|为每种情况写下一步|试走路线','先写出两种情况对应的办法，再从使用者视角选一种，看到下一步。','中','每个选项都要连到正确的说明。','让第一次尝试的同学选一次，看他能否继续。'],
+ ['compare','办法对照本','记下每次试过的办法和结果，比较哪个更省事。','试过几种办法却记不清效果','想改进重复任务的人','记录办法|填写实际结果|并排对照','记录两种办法和各自结果，打开对照页，挑一个下次再试。','中','需要把多次记录对应到各自的办法。','请同学按两种办法各试一次，看看记录是否足够帮助选择。'],
+ ['remind','出发前提醒卡','把最容易忘的一件事放到一张可随时打开的提醒卡上。','开始任务前忘了准备','容易漏准备事项的人','写下场景|填写提醒|打开出发前卡片','写好场景和提醒，模拟再次出发，打开卡片查看。','低','一张文字卡就能试用。','请同学出发前看一眼，告诉你是否想起需要准备的东西。'],
+ ['order','步骤排序桌','移动步骤，找出更好操作的顺序。','步骤前后关系混乱','需要教别人做一件事的人','添加步骤|上下移动|播放步骤','写下三个动作，调整顺序，再逐步播放给同学看。','中','排序和播放要保持一致。','让同学照着做，记下第一个顺序不合理的地方。'],
+ ['timing','耗时记录纸','记录每一步花了多久，找出最值得先改的一步。','感觉慢却说不清时间花在哪','常重复同一套操作的人','命名步骤|开始与结束计时|比较各步用时','给任务分步，边做边计时，结束后对照每一步的记录。','中','计时和切换步骤需要配合。','请同学做一遍日常任务，看用时最长的一步是否出乎意料。']
+].map(([id,name,intro,pain,who,features,flow,level,reason,test])=>({id,name,intro,pain,who,features:features.split('|'),flow,level,reason,test}));
+const $=id=>document.getElementById(id),app=$('app');
+const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+function fresh(){return {page:'home',story:'',example:0,questions:[],answers:{},q:0,query:'',searched:'',mode:'ok',votes:{},offset:0,filter:'',hidden:[],chosen:'',draft:'',dirty:false,history:[],questionMeta:[],analysis:null,liveSources:[],ticket:'',searchState:'',queryDirty:false,skipAnalysis:false,liveProjects:null,localProjects:false,requested:null,why:false,chooseSearch:false}}
+let s=fresh();
+const hack=()=>/黑客松|选题|赛题|项目灵感/.test(s.story);
+const known=()=>examples.includes(s.story.trim());
+const label=()=>s.page==='evidence'&&s.analysis?'AI 初步建议':s.liveProjects?'AI 生成 · 待验证':known()?'本地演示':'本地草稿 · 规则生成';
+const answerText=()=>s.questions.map(q=>s.answers[q]?.trim()).filter(a=>a&&a!=='不知道').join(' ');
+function questions(){
+ const t=s.story, items=[];
+ if(hack()&&!/想不出|完全没|完全没有|有几个|有一些|好几个/.test(t))items.push('你是想不出点子，还是有几个想法却选不下来？');
+ if(!/每次|经常|第一次|每天|偶尔|总是|反复/.test(t))items.push('最近一次是什么时候？这种情况平时也会遇到吗？');
+ if(!/只好|我试过|我试着|我通常会/.test(t))items.push('当时你怎么应付过去的？哪一步最费劲？');
+ if(hack()&&!/课程设计|平时做/.test(t))items.push('平时做课程设计或小工具时，你也有类似的感觉吗？');
+ return items.slice(0,2)
+}
+function results(){if(available.zhihu)return s.liveSources;if(!offline()||s.mode!=='ok')return [];return clues.filter(c=>c.terms.some(t=>s.searched.includes(t)))}
+function selected(){return results().filter(c=>s.votes[c.id]==='yes')}
+function judgment(){if(s.analysis){const j=s.analysis.judgment;return [judgmentLabels[j.state],j.reason+' '+j.next]}const t=s.story+' '+answerText();
+ if(/偶发|第一次遇到|只发生过一次|只遇到过一次|忘记带伞/.test(t))return ['暂时不适合做项目','这次经历看起来比较偶然。可以先给自己写一条提醒，下次出发前看一眼，再决定要不要做成工具。'];
+ if(/每次|经常|每天|反复|总是/.test(t))return ['适合做项目','你提到了反复出现的困难。可以先挑其中一步做个小工具，看看下一次能否省点力气。'];
+ return ['还需确认','你描述了一次具体困难。可以先问一位做过同样事情的人，他是怎么处理的，再决定要做多大。']}
+function pool(){
+ const list=(hack()?catalog:catalog.slice(6)).filter(p=>!s.hidden.includes(p.id));
+ if(hack()&&/选不下|挑不出|有几个|范围太大/.test(answerText())){
+   list.sort((a,b)=>Number(b.id==='sieve')-Number(a.id==='sieve'));
+ }
+ return list;
+}
+function trio(){if(s.liveProjects)return s.liveProjects;let ps=pool();if(s.filter==='simple')ps.sort((a,b)=>Number(b.level==='低')-Number(a.level==='低'));
+ if(s.filter==='show')ps.sort((a,b)=>Number(['rehearse','ballot','route','order'].includes(b.id))-Number(['rehearse','ballot','route','order'].includes(a.id)));
+ return [0,1,2].map(n=>ps[(s.offset+n)%ps.length])}
+const pcurrent=()=>(s.liveProjects||catalog).find(p=>p.id===s.chosen);
+const ai=p=>p.ai||(p.id==='split'?'首版可用问题模板。以后可让 AI 帮忙换一种问法，答案由真人提供。':'首版用表单和明确的操作即可，独立于 AI 运行。');
+const btn=(act,title,cls='',attr='')=>'<button type="button" class="'+cls+'" data-act="'+act+'" '+attr+'>'+esc(title)+'</button>';
+const intro=(title,desc,kicker='')=>'<div class="intro">'+(kicker?'<div class="eyeline">'+esc(kicker)+'</div>':'')+'<h1 tabindex="-1">'+title+'</h1><p class="lead">'+esc(desc)+'</p></div>';
+const status='<p id="status" class="status" role="status"></p>';
+const back=(act,title)=>btn(act,'← '+title,'link back');
+const textfield=(id,value,desc)=>'<textarea id="'+id+'" aria-label="'+esc(desc)+'">'+esc(value)+'</textarea>';
+
+const available={ai:false,zhihu:false,canConfigureModel:false};
+// Set this to the CloudBase HTTPS service URL for AiWorks hosting.
+const API_BASE_URL='';
+const API_ROOT=API_BASE_URL.replace(/\/+$/,'');
+const statusBadge=document.querySelector('.mode');
+let pending=false;
+const judgmentLabels={fit:'适合做项目',uncertain:'还需确认',unfit:'暂时不适合做项目'};
+const projectTypeLabels={simple:'先做个小工具',interactive:'适合现场演示',advanced:'值得继续探索'};
+const offline=()=>location.protocol==='file:'||(!available.ai&&!available.zhihu);
+function context(){
+ return {story:s.story,history:s.history.filter(Boolean)};
+}
+async function readApiResponse(response){
+ let value;
+ try{value=JSON.parse(await response.text())}
+ catch{
+  if(response.status===502||response.status===504)throw new Error('AI 等待时间过长，暂时没有生成结果。可以重试，或使用本地草稿。');
+  throw new Error('服务暂时返回了错误页面，请稍后重试。');
+ }
+ if(!response.ok)throw new Error(value.error||'服务暂时不可用。');
+ return value;
+}
+async function api(route,body,message){
+ pending=true;
+ app.setAttribute('aria-busy','true');
+ const controls=app.querySelectorAll('button, input, textarea, select');
+ controls.forEach(control=>control.disabled=true);
+ notice(message);
+ try {
+   const response=await fetch(API_ROOT+'/api/'+route,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(49000)});
+   return await readApiResponse(response);
+ }catch(error){
+   throw new Error(error.name==='TimeoutError'||error instanceof TypeError?'连接超时或中断，请重试。':error.message);
+ }finally{
+   pending=false;
+   app.removeAttribute('aria-busy');
+   controls.forEach(control=>control.disabled=false);
+ }
+}
+function problem(error, action, fallback){
+ const box=$('status');
+ box.textContent=error.message;
+ box.insertAdjacentHTML('afterend','<div class="actions">'+btn(action,'重试')+(fallback?btn(fallback,'使用本地草稿','link'):'')+'</div>');
+}
+function analysisQuery(){
+ return hack()?'黑客松 项目 选题':/报名|附件/.test(s.story)?'校园活动 报名 材料':'';
+}
+function enterEvidence(){
+ if(!s.queryDirty){
+   s.query=s.analysis?.query||analysisQuery();
+   if(!available.zhihu)s.searched=s.query;
+ }
+ go('evidence');
+}
+async function analyzeLive(skip=false){
+ s.skipAnalysis=skip;
+ render(false);
+ try{
+   const value=await api('analyze',{...context(),skip},'正在梳理你的经历…');
+   if(!value.valid){go('home');notice(value.tip);$('story').focus();return}
+   s.analysis=value;
+   if(value.question&&!skip&&s.history.length<2){
+     s.q=s.history.length;
+     s.questions[s.q]=value.question.text;
+     s.questionMeta[s.q]=value.question;
+     go('ask');
+   }else enterEvidence();
+ }catch(error){problem(error,'retryAnalysis','localAnalysis')}
+}
+async function answerLive(status){
+ const q=s.questionMeta[s.q],answer=s.answers[q.text]?.trim();
+ if(status==='answered'&&!answer){notice('可以写一句，也可以选“不知道”。');return}
+ s.history=s.history.slice(0,s.q);
+ s.history.push({topic:q.topic,question:q.text,status,answer:status==='answered'?answer:''});
+ s.questions=s.questions.slice(0,s.q+1);
+ s.questionMeta=s.questionMeta.slice(0,s.q+1);
+ s.liveSources=[];s.ticket='';s.searched='';s.votes={};s.queryDirty=false;s.searchState='';
+ clearDerived();
+ await analyzeLive();
+}
+async function searchLive(){
+ const query=s.query.trim();
+ if(!query){notice('写几个关键词再搜索。');$('query').focus();return}
+ render(false);
+ try{
+   const value=await api('search',{query},'正在查找知乎讨论…');
+   s.liveSources=value.sources;s.ticket=value.ticket;s.searched=query;s.searchState='done';s.votes={};
+   clearDerived();render(false);
+ }catch(error){
+   s.searchState='failed';render(false);notice(error.message);
+ }
+}
+async function generateLive(preference='', avoid=[]){
+ s.requested={preference,avoid};
+ render(false);
+ try{
+   const value=await api('projects',{...context(),ids:selected().filter(c=>c.url).map(c=>c.id),ticket:s.ticket,preference,avoid},'正在整理三个项目想法…');
+   s.liveProjects=value.projects.map((p,i)=>({...p,id:'live-'+i}));
+   s.localProjects=false;s.chosen='';s.draft='';
+   go('ideas');
+ }catch(error){problem(error,'retryProjects','localProjects')}
+}
+function searchMarkup(){
+ const cards=results();
+ const state=s.searchState;
+ let message='';
+ if(available.zhihu){
+   if(state==='failed'){
+     message='<p class="note warn">知乎搜索失败。'+(cards.length?'上次的结果和选择已保留。':'可以重试，或只用你的经历继续。')+'</p>';
+   }else if(state==='done'&&!cards.length){
+     message='<p class="note">这次搜索没有找到可用的讨论。可以换个词再搜。</p>';
+   }else if(state===''){
+     message='<p class="note">还没搜索。点击「搜索知乎讨论」后，这里会显示结果。</p>';
+   }
+ }else if(!offline()){
+   const help=available.canConfigureModel?'可以返回首页，在「连接设置」里启用知乎搜索。':'可以用你的经历继续生成。';
+   message='<p class="note">知乎搜索未启用。'+help+'</p>';
+ }else if(!cards.length){
+   message='<p class="note">本地演示库没有匹配的示例。</p>';
+ }
+ return message+cards.map(c=>{
+   const meta=c.url?[c.author,Number.isInteger(c.likes)?c.likes+' 赞同':'',Number.isInteger(c.comments)?c.comments+' 评论':''].filter(Boolean).join(' · '):'';
+   const source=c.url?'<a href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">查看知乎原文</a>':'<span class="tag">虚构示例</span>';
+   return '<article class="source">'+source+'<h3>'+esc(c.title)+'</h3>'+(meta?'<p class="minor">'+esc(meta)+'</p>':'')+'<p>'+esc(c.body)+'</p><p class="minor">'+(c.url?(c.terms.length?'讨论中提到了「'+esc(c.terms.join('、'))+'」。':'由搜索词「'+esc(s.searched)+'」找到。')+' 可以核对是否卡在同一步。':'演示用的参考线索。')+'</p><div class="actions">'+['yes','no'].map((v,i)=>btn('vote',i?'不太相关':'这条和我有关','','data-id="'+esc(c.id)+'" data-v="'+v+'" aria-pressed="'+(s.votes[c.id]===v)+'"')).join('')+'</div></article>';
+ }).join('');
+}
+
+function home(){
+ const hero = '<div class="cover"><div class="cover-copy"><h1 tabindex="-1">把生活里的小麻烦，<br>变成下一个项目。</h1><p>写下一次真实经历，找到三个可以动手试试的项目想法。</p></div><canvas id="island" width="720" height="380" aria-hidden="true"></canvas></div>';
+ return hero + '<section class="sheet notebook"><label for="story">最近，有什么事让你卡住了？</label><textarea id="story" maxlength="4000" class="writing" rows="3" placeholder="比如，上次参加黑客松，我花了两晚想选题。代码会写，可打开编辑器时，还是不知道做什么……">'+esc(s.story)+'</textarea><div class="notebook-tools"><div class="sample-tools">'+btn('sample','试试选题示例','link')+btn('swap','换个生活示例','link')+btn('clear','清空','link')+'</div>'+btn('start','帮我找项目灵感 →','primary')+'</div>'+status+'</section><div class="foot"><span>写下经历　→　回答追问　→　挑选项目</span><span>'+esc(available.ai?'开始后会将经历与回答提交给 AI 服务，请省略个人隐私。':available.zhihu?'只有你提交的搜索词会发给知乎。':'离线演示使用本地素材。')+'</span></div>';
+}
+
+// An offline contour illustration drawn in the proportions of the notebook cover.
+function drawIsland(){
+ const ctx=$('island').getContext('2d');
+ if(!ctx)return;
+ ctx.clearRect(0,0,720,380);
+ ctx.strokeStyle='#cadaaf';ctx.lineWidth=1;
+ for(let y=22;y<380;y+=32){for(let x=12;x<720;x+=32){ctx.fillStyle='#bacbad';ctx.fillRect(x,y,2,2)}}
+ function contour(cx,cy,rx,ry,phase,scale){
+   ctx.beginPath();
+   for(let i=0;i<=180;i++){
+     const a=i*Math.PI/90;
+     const bend=1+.12*Math.sin(3*a+phase)+.09*Math.cos(5*a-phase)+.045*Math.sin(8*a);
+     const x=cx+scale*rx*Math.cos(a)*bend;
+     const y=cy+scale*ry*Math.sin(a)*bend-.2*(x-cx);
+     if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+   }
+   ctx.closePath();
+ }
+ function land(cx,cy,rx,ry,phase){
+   for(const scale of [1.26,1.15]){contour(cx,cy,rx,ry,phase,scale);ctx.strokeStyle='#9db7a1';ctx.stroke()}
+   const inks=['#d0dba6','#bdd098','#a6c18b','#88ae82','#669b77','#417d67'];
+   inks.forEach((ink,i)=>{contour(cx+i*3,cy-i*2,rx,ry,phase,1-i*.135);ctx.fillStyle=ink;ctx.fill();ctx.strokeStyle='#557851';ctx.stroke()})
+ }
+ land(420,193,156,91,1);land(159,261,48,30,3);land(604,77,24,14,2);
+ ctx.beginPath();ctx.moveTo(170,257);ctx.bezierCurveTo(260,300,252,183,320,211);ctx.quadraticCurveTo(385,234,432,169);ctx.strokeStyle='#3d6156';ctx.lineWidth=2.5;ctx.setLineDash([6,7]);ctx.stroke();ctx.setLineDash([]);
+ ctx.fillStyle='#fff7d9';ctx.beginPath();ctx.arc(171,256,6,0,Math.PI*2);ctx.fill();ctx.stroke();
+ ctx.fillStyle='#c06945';ctx.beginPath();ctx.moveTo(432,134);ctx.lineTo(457,140);ctx.lineTo(432,147);ctx.closePath();ctx.fill();
+ ctx.beginPath();ctx.moveTo(432,166);ctx.lineTo(432,132);ctx.stroke();
+}
+function ask(){
+ const question=s.questions[s.q], meta=s.questionMeta[s.q];
+ const reason=meta?.why||(/每次|平时也/.test(question)?'发生频率会影响是否值得专门做个工具。':'你现在怎样处理，会影响应该先解决哪一步。');
+ return back('prev','上一步')+intro(esc(question),'想起什么就写什么，也可以直接跳过。',(meta?'AI 追问':'演示追问')+' · 第 '+(s.q+1)+' 题，最多两题')
+ +'<section class="sheet"><label for="answer">你的回答</label><textarea id="answer" maxlength="1000">'+esc(s.answers[question]||'')+'</textarea>'
+ +'<div class="actions">'+btn('why','为什么问这个','link','aria-expanded="'+s.why+'"')+btn('irrelevant','这题不相关','link')+btn('unknown','不知道','link')+btn('skip','跳过追问','link')+btn('next','继续 →','primary')+'</div>'
+ +(s.why?'<p class="note">'+esc(reason)+'</p>':'')+status+'</section>';
+}
+function searchChoice(){
+ if(!s.chooseSearch)return '';
+ const count=selected().length;
+ return '<div class="note warn" id="search-choice" tabindex="-1"><p>你改了搜索词。'+(count?'上次仍选着 '+count+' 条讨论。':'也可以只用你的经历继续。')+'</p><div class="actions">'
+   +btn('search','用新词搜索','primary')+btn('keepSearch',count?'沿用上次选中的讨论':'只用我的经历')+'</div></div>';
+}
+function evidence(){
+ const [title,why]=judgment();
+ const facts=s.analysis?.known?.length?'<ul>'+s.analysis.known.map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul>':'';
+ const unknown=s.analysis?.missing?.length?'<p class="minor">还不清楚 · '+esc(s.analysis.missing.join('、'))+'</p>':'';
+ const searchControl=available.zhihu||offline()?'<label for="query">查找知乎线索</label><input id="query" maxlength="120" value="'+esc(s.query)+'"><div class="actions">'+btn('search',s.searchState==='failed'?'重试搜索':'搜索知乎讨论')
+    +(offline()?'<label class="minor">演示情形 <select id="mode" style="width:auto">'+[['ok','正常查找'],['none','没有结果'],['fail','查找失败']].map(([v,n])=>'<option value="'+v+'" '+(v===s.mode?'selected':'')+'>'+n+'</option>').join('')+'</select></label>':'')+'</div>':'<h2>知乎线索</h2>';
+ return back('prev','修改上一页')+intro('看看哪些线索和你有关','先核对经历，再挑选可以参考的讨论。',label())+
+ '<section class="sheet"><div class="paper-section"><h2>你的经历</h2><p class="excerpt">'+esc(s.story)+'</p>'+facts+(s.analysis?'':s.questions.filter(q=>s.answers[q]).map(q=>'<p class="detail">'+esc(q)+'　'+esc(s.answers[q])+'</p>').join(''))+'</div>'
+ +'<div class="paper-section">'+searchControl+(offline()&&s.mode==='fail'?'<p class="note warn">演示查询失败。可以重试或继续。</p>'+btn('retry','重试'):searchMarkup())
+ +'<p class="minor">'+(available.zhihu&&!available.ai?'选中的原文会保存在本地草稿里，供你核对。':'你可以选择哪些讨论值得参考。')+' 相似经历不能说明有多少人遇到这个问题。</p></div>'
+ +'<div class="paper-section"><h2>'+esc(title)+'</h2><p>'+esc(why)+'</p>'+unknown+'</div><div class="actions">'+btn('ideas',title==='暂时不适合做项目'?'我仍想试试，看看项目想法 →':'看看 3 个项目想法 →','primary')+'</div>'+searchChoice()+status+'</section>';
+}
+function ideas(){return back('evidence','查看经历和线索')+intro('你想先试试哪一个？','选一个展开，就能看到第一版做什么，以及可以交给 Codex 的开发提示词。',label())+
+ '<div class="cards">'+trio().map(p=>'<article class="card">'+(p.type?'<p class="tag">'+projectTypeLabels[p.type]+'</p>':'')+'<h2>'+esc(p.name)+'</h2><p>'+esc(p.intro)+'</p><p class="minor">解决哪一步 · '+esc(p.pain)+'</p><p><strong>先做</strong>　'+esc(p.features.slice(0,2).join('、'))+'</p><p class="minor">难度'+p.level+' · '+esc(p.reason)+'</p><p class="minor">AI · '+esc(ai(p))+'</p>'+btn('open','展开这个方向 →','primary','data-id="'+p.id+'"')+btn('hide','不想做这一类','link','data-id="'+p.id+'"')+'</article>').join('')+'</div><div class="actions">'+btn('batch','再换一批')+btn('simple','更简单一点','','aria-pressed="'+(s.filter==='simple')+'"')+btn('show','更适合黑客松展示','','aria-pressed="'+(s.filter==='show')+'"')+'</div>'+status}
+function sourceStatus(ref){
+ return ref.impact || '已选资料，尚未用于生成。';
+}
+function plan(p){
+ const chosen=selected();
+ const refs=p.references
+   ?p.references.flatMap(ref=>chosen.filter(c=>c.id===ref.id).map(c=>({...c,impact:ref.impact})))
+   :chosen.map(c=>({...c,impact:c.url?'':c.use}));
+ const improvement=p.references?'':refs.filter(c=>!c.url).map(c=>c.impact).join(' ');
+ const referenceText=refs.map(c=>
+   (c.url?'':'虚构示例 · ')+c.title+'\n'+sourceStatus(c)+(c.url?'\n'+c.url:'')
+ ).join('\n\n');
+ const sourceSummary=refs.length
+   ?'搜索词 · '+s.searched+'\n'+referenceText
+   :!available.zhihu&&!offline()?'知乎搜索未启用。'
+   :available.zhihu&&s.searchState==='failed'?'知乎搜索请求失败，本次未采用讨论。'
+   :available.zhihu&&!s.searchState?'本次未搜索知乎。'
+   :available.zhihu&&!results().length?'此次搜索未找到可用讨论。'
+   :chosen.length?'这个项目方向未引用已选讨论。':'本次未选择知乎线索。';
+ const features=[...p.features];if(improvement)features[features.length-1]+='。'+improvement;
+ const design=p.implementation||'做成一个可以双击打开的中文网页，按“'+p.features.join(' → ')+'”组织操作。';
+ const excluded=p.excluded||'首版省去登录、云同步和多人协作，只做上面这一次操作。';
+ const prompt=['你是一名产品工程师，请帮我制作一个可以立即体验的最小网页原型。','项目名称：'+p.name,'要解决的问题：'+s.story,'目标用户：'+p.who,'一句话价值：'+p.intro,'请只实现以下最小功能：\n'+features.map((v,i)=>(i+1)+'. '+v).join('\n'),'完整使用流程：'+p.flow,'首版不要做：'+excluded,'AI 的作用：'+ai(p),'界面要求：用简体中文，打开即看到第一步。按钮用日常短句，手机上不重叠、不溢出。','技术要求：默认单个 HTML，内嵌 CSS 和 JavaScript。双击可用，无需构建工具、后端或外部库。如确实需要其他形态，先说明原因。所有演示数据标明来源。','完成后检查：新人完整操作、空输入、返回修改、重新开始、手机排版和按钮反馈。'].join('\n\n');
+ const fields=[['一句话介绍',p.intro],['原始问题',s.story],['可能会帮到谁',p.who],['什么时候用',p.scenario||'遇到“'+p.pain+'”时。'],['第一版做什么',features.map((v,i)=>(i+1)+'. '+v).join('\n')],['打开后怎么用',p.flow],['首版范围',excluded],['需要 AI 吗',ai(p)],['怎么做',design],['制作难度',p.level+'。'+p.reason],['比赛现场怎么演示',p.demo||'先介绍遇到的困难，再请观众操作。'+p.flow],['找真人试一试',p.test],['你的经历和回答',[s.story,...s.questions.filter(q=>s.answers[q]).map(q=>q+' '+s.answers[q])].join('\n')],['参考的知乎线索',sourceSummary],['还需要确认的推测',p.hypothesis||'这个做法也许能帮到'+p.who+'。需要观察他们能否用它完成一次任务。']];
+ return {fields,prompt,refs,text:[p.name,label(),...fields.map(([k,v])=>k+'\n'+v)].join('\n\n')}
+}
+function fieldGroup(title,fields,open=false){
+ return '<details class="field-group" '+(open?'open':'')+'><summary>'+esc(title)+'</summary><dl>'+fields.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl></details>';
+}
+function sourceImpact(refs){
+ if(!refs.length)return '';
+ const real=refs.some(c=>c.url);
+ const heading=real?(refs.some(c=>c.impact)?'知乎讨论怎样改变了方案':'你选中的知乎讨论'):'本地示例怎样改变了方案';
+ return '<section class="note block" aria-labelledby="source-impact-title"><h3 id="source-impact-title">'+heading+'</h3>'+refs.map(c=>{
+   const source=c.url?'<a href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">'+esc(c.title)+'</a>':esc(c.title);
+   return '<p>'+source+'<br>'+esc(sourceStatus(c))+'</p>';
+ }).join('')+'</section>';
+}
+function detail(){const p=pcurrent(),r=plan(p);return back('ideas','换个方向')+intro(esc(p.name),p.intro,label())+
+ '<div class="sheet"><div class="row"><h2>你的项目方案</h2>'+btn('copyPlan','复制项目方案')+'</div>'
+ +btn('copyPrompt','复制 vibe coding 提示词','primary')
+ +fieldGroup('第一版怎么做',r.fields.slice(4,10),true)
+ +sourceImpact(r.refs)
+ +fieldGroup('谁会用，为什么用',r.fields.slice(1,4))
+ +fieldGroup('怎么演示和试用',r.fields.slice(10,12))
+ +fieldGroup('这个想法参考了什么',r.fields.slice(12))
+ +'<div class="paper-section">' +'<details><summary>查看开发提示词</summary><pre>'+esc(r.prompt)+'</pre></details></div><div class="paper-section"><h2>想听听别人的经历？</h2>'+btn('draft','整理成知乎提问草稿')+(s.draft?'<div class="block">'+textfield('draft',s.draft,'可编辑的知乎提问草稿')+btn('copyDraft','复制提问草稿')+'<small>　编辑后可自行发布。</small></div>':'')+'</div><div class="actions">'+btn('download','下载为文本文件')+btn('edit','修改原始经历','link')+btn('reset','重新开始','link')+'</div>'+status+'</div>'}
+function render(focus=true){
+ const before=document.activeElement;
+ const key=before?.dataset.act;
+ const target=key ? [...['act','id','v']].map(k=>before.dataset[k]) : null;
+ const control=before?.id;
+ app.dataset.page=s.page;
+ app.innerHTML=({home,ask,evidence,ideas,detail}[s.page])();
+ $('open-settings').hidden=!available.canConfigureModel||s.page!=='home';
+ if(s.page==='home')drawIsland();
+ if(focus){app.querySelector('h1').focus({preventScroll:true});window.scrollTo(0,0);return}
+ const replacement=target ? Array.from(app.querySelectorAll('[data-act]')).find(el=>['act','id','v'].every((k,i)=>el.dataset[k]===target[i])) : control && $(control);
+ if(replacement)replacement.focus({preventScroll:true});
+ else if(key==='hide')app.querySelector('[data-act="open"]')?.focus();
+}
+function go(page){s.page=page;render()}
+function notice(msg){if($('status'))$('status').textContent=msg}
+function clearDerived(){s.liveProjects=null;s.localProjects=false;s.offset=0;s.filter='';s.hidden=[];s.chosen='';s.draft='';s.chooseSearch=false}
+function draftFor(p){if(p.draft)return p.draft;const short=s.story.slice(0,48);return '标题：遇到“'+short+(s.story.length>48?'……':'')+'”时，你会怎么做？\n\n'+s.story+'\n\n我想试做“'+p.name+'”。你上一次遇到类似情况时是怎么处理的？哪一步最花力气？'}
+async function copy(value,button){
+ try{
+   await navigator.clipboard.writeText(value);
+   if(button.isConnected){button.textContent='已复制 ✓';notice('已复制。')}
+ }catch{
+   const d=$('fallback');$('copyText').value=value;
+   if(!d.open)d.showModal();
+   $('copyText').focus();$('copyText').select();
+ }
+}
+function download(){try{const r=plan(pcurrent()),url=URL.createObjectURL(new Blob(['\ufeff',r.text,'\n\n开发提示词\n',r.prompt,'\n\n知乎提问草稿\n',s.draft||draftFor(pcurrent())],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=pcurrent().name+'.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);notice('已请求下载，请查看浏览器下载记录。')}catch{notice('下载失败，可以使用上方的复制按钮。')}}
+
+function updateStory(v){
+ if(v===s.story)return;
+ s.story=v;s.dirty=true;s.analysis=null;s.history=[];s.questions=[];s.questionMeta=[];s.answers={};
+ s.liveSources=[];s.ticket='';s.votes={};s.searched='';s.searchState='';s.queryDirty=false;s.query='';s.mode='ok';clearDerived();
+}
+app.addEventListener('input',e=>{
+ if(e.target.id==='story'){updateStory(e.target.value)}
+ if(e.target.id==='answer'){s.answers[s.questions[s.q]]=e.target.value;clearDerived()}
+ if(e.target.id==='query'){s.query=e.target.value;s.queryDirty=true}
+ if(e.target.id==='draft')s.draft=e.target.value;
+});
+app.addEventListener('change',e=>{if(e.target.id==='mode'){s.mode=e.target.value;s.votes={};clearDerived();render(false)}});
+function search(){s.chooseSearch=false;if(available.zhihu)return searchLive();s.searched=s.query.trim();s.votes={};clearDerived();render(false)}
+function validStory(){
+ const text=s.story.trim();
+ if(text.length>=9&&!/^(没想法|不知道|没有想法|不清楚|很烦|好烦|真的|感觉|好累|不开心|[\s。，！？!?])+$/.test(text))return true;
+ notice('可以从上一次说起：你在做什么，哪一步让你停了下来？');$('story').focus();return false;
+}
+function localStart(){
+ s.analysis=null;s.history=[];s.questionMeta=[];
+ s.questions=questions();s.dirty=false;s.q=0;
+ if(s.questions.length)go('ask');else enterEvidence();
+}
+function start(){
+ if(!validStory())return;
+ if(!s.dirty&&s.questions.length){s.q=0;go('ask');return}
+ if(!s.dirty&&s.analysis){enterEvidence();return}
+ s.dirty=false;
+ if(available.ai)analyzeLive();else localStart();
+}
+function advance(){
+ s.why=false;if(s.q+1>=s.questions.length){enterEvidence();return}
+ const last=s.answers[s.questions[s.q]]||'';
+ s.questions[s.q+1]=questions()[s.q+1];
+ if(hack()&&/有几个|有一些|选不下|范围太大/.test(last)){
+   s.questions[s.q+1]='回想那几个点子，你当时最难比较的是时间、难度，还是想帮到谁？';
+ }else if(hack()&&/没有想法|想不出|没想法/.test(last)){
+   s.questions[s.q+1]='在比赛之外，最近有什么小事让你觉得“要是能省掉这一步就好了”？';
+ }
+ s.q++;render();
+}
+function continueToIdeas(){
+ s.chooseSearch=false;
+ if(available.ai&&!s.liveProjects&&!s.localProjects){generateLive();return}
+ go('ideas');
+}
+app.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-act]');if(pending||!b||!app.contains(b))return;
+ switch(b.dataset.act){
+ case 'sample':case 'swap':case 'clear':{
+ const action=b.dataset.act;if(action==='swap')s.example=(s.example+1)%examples.length;else s.example=0;
+ updateStory(action==='clear'?'':examples[s.example]);$('story').value=s.story;$('story').focus();notice('');break}
+ case 'start':start();break;
+ case 'prev':s.why=false;if(s.page==='ask'&&s.q){s.q--;render()}else if(s.page==='evidence'&&s.questions.length){go('ask')}else go('home');break;
+ case 'why':s.why=!s.why;render(false);break;
+ case 'irrelevant':s.why=false;if(s.questionMeta[s.q])answerLive('irrelevant');else enterEvidence();break;
+ case 'retryAnalysis':analyzeLive(s.skipAnalysis);break;
+ case 'localAnalysis':if(s.page==='home')localStart();else {s.analysis=null;enterEvidence()}break;
+ case 'next':s.why=false;if(s.questionMeta[s.q]){answerLive('answered');break}if(!s.answers[s.questions[s.q]]?.trim()){notice('可以写一句，或选择“不知道”。');return}advance();break;
+ case 'unknown':s.why=false;if(s.questionMeta[s.q]){answerLive('unknown');break}s.answers[s.questions[s.q]]='不知道';clearDerived();advance();break;
+ case 'skip':s.why=false;if(s.questionMeta[s.q]){s.history=s.history.slice(0,s.q);analyzeLive(true)}else enterEvidence();break;
+ case 'retry':s.mode='ok';search();break;
+ case 'search':search();break;
+ case 'vote':s.votes[b.dataset.id]=b.dataset.v;clearDerived();render(false);break;
+ case 'evidence':go('evidence');break;
+ case 'retryProjects':generateLive(s.requested.preference,s.requested.avoid);break;
+ case 'localProjects':s.localProjects=true;s.liveProjects=null;s.chosen='';s.draft='';go('ideas');break;
+ case 'keepSearch':continueToIdeas();break;
+ case 'ideas':
+   if(s.page!=='evidence'){go('ideas');break}
+   if(s.queryDirty&&s.searched!==s.query.trim()){
+     s.chooseSearch=true;render(false);$('search-choice').focus();break;
+   }
+   continueToIdeas();break;
+ case 'batch':if(s.liveProjects){generateLive('换三个实质不同的方向。',s.liveProjects.map(p=>p.name));break}if(pool().length===3){if(!confirm('其余方向都已隐藏。要把它们放回来重新挑选吗？'))break;s.hidden=[]}s.offset=(s.offset+Math.min(3,pool().length-3))%pool().length;render(false);break;
+ case 'simple':case 'show':if(s.liveProjects){generateLive(b.dataset.act==='simple'?'缩小范围，让初学者更容易动手。':'让三个想法都各有一个可现场操作的演示。',s.liveProjects.map(p=>p.name));break}s.filter=b.dataset.act;s.offset=0;render(false);notice(s.filter==='simple'?'已优先展示步骤更少的做法。':'已优先展示可以现场操作的做法。');break;
+ case 'hide':if(s.liveProjects){const project=s.liveProjects.find(p=>p.id===b.dataset.id);generateLive('避开这个方向及相近做法：'+project.name,[project.name]);break}if(pool().length<=3){if(!confirm('只剩这三个方向了。要从之前隐藏的想法中换一个回来吗？'))break;s.hidden.shift()}s.hidden.push(b.dataset.id);s.offset=0;render(false);notice('已换掉这个方向。');break;
+ case 'open':if(s.chosen!==b.dataset.id)s.draft='';s.chosen=b.dataset.id;go('detail');break;
+ case 'edit':go('home');break;
+ case 'draft':s.draft=s.draft||draftFor(pcurrent());render(false);$('draft').focus();break;
+ case 'copyPlan':copy(plan(pcurrent()).text,b);break;
+ case 'copyPrompt':copy(plan(pcurrent()).prompt,b);break;
+ case 'copyDraft':copy(s.draft,b);break;
+ case 'download':download();break;
+ case 'reset':if(confirm('重新开始会清空这次的经历和回答。确定重新开始吗？')){s=fresh();go('home')}break;
+ }
+});
+render(false);
+function updateAvailability(value){
+ available.ai=value.ai===true;
+ available.zhihu=value.zhihu===true;
+ available.canConfigureModel=value.canConfigureModel===true;
+ statusBadge.textContent=available.ai&&available.zhihu?'AI + 知乎':available.ai?'AI 已配置':available.zhihu?'知乎搜索 · 本地草稿':'离线演示';
+ $('model-config-state').textContent=available.ai?'已启用':'未启用';
+ $('zhihu-config-state').textContent=available.zhihu?'已启用':'未启用';
+ render(false);
+}
+const settings=$('model-settings');
+let testingConnection=false;
+$('open-settings').addEventListener('click',()=>{
+ $('settings-status').textContent='';
+ $('zhihu-settings-status').textContent='';
+ settings.showModal();
+});
+$('close-settings').addEventListener('click',()=>settings.close());
+settings.addEventListener('cancel',event=>{
+ if(testingConnection)event.preventDefault();
+});
+settings.addEventListener('close',()=>{
+ $('model-key').value='';
+ $('zhihu-secret').value='';
+});
+function bindConnection(formId,path,fields,statusId,service){
+ const form=$(formId), status=$(statusId);
+ form.addEventListener('submit',async event=>{
+   event.preventDefault();
+   if(testingConnection)return;
+   const body=Object.fromEntries(Object.entries(fields).map(([name,id])=>[name,$(id).value]));
+   const controls=settings.querySelectorAll('input, button');
+   testingConnection=true;
+   form.setAttribute('aria-busy','true');
+   controls.forEach(control=>control.disabled=true);
+   status.textContent='正在测试'+service+'…';
+   try {
+     const response=await fetch(API_ROOT+'/api/'+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:AbortSignal.timeout(49000)});
+     const value=await readApiResponse(response);
+     if(!available.ai&&value.ai)s.dirty=true;
+     form.querySelector('input[type=password]').value='';
+     updateAvailability(value);
+     status.textContent=service+'已启用。';
+   }catch(error){
+     status.textContent=error.name==='TimeoutError'||error instanceof TypeError?'连接超时或中断，请稍后重试。':error.message;
+   }finally{
+     testingConnection=false;
+     form.removeAttribute('aria-busy');
+     controls.forEach(control=>control.disabled=false);
+   }
+ });
+}
+bindConnection('model-form','model-config',{baseUrl:'model-base',key:'model-key',name:'model-name'},'settings-status','AI 模型');
+bindConnection('zhihu-form','zhihu-config',{secret:'zhihu-secret'},'zhihu-settings-status','知乎搜索');
+if(location.protocol!=='file:'){
+ fetch(API_ROOT+'/api/status',{signal:AbortSignal.timeout(3500)})
+   .then(res=>res.ok?res.json():null)
+   .then(value=>{
+     if(value){
+       if(s.page==='home'&&!pending)updateAvailability(value);
+       else available.canConfigureModel=value.canConfigureModel===true;
+     }
+   }).catch(()=>{});
+}
+</script></body></html>
